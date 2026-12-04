@@ -1,4 +1,4 @@
-{% set version = "0.7.6" %}
+{% set version = "0.7.7" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/easystats_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/easystats/easystats_{{ version }}.tar.gz
-  sha256: 661e659f1e578b1f07a56a638dc1777524bb460b6988c8597bb792236278cf02
+  sha256: b500402d611e9abcf2f048579c0d53b4339af390f7b9d013f02b0a0f3c9eb0d9
 
 build:
   number: 0
