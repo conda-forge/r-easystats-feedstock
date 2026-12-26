@@ -3,7 +3,7 @@
 
 package:
   name: r-easystats
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b500402d611e9abcf2f048579c0d53b4339af390f7b9d013f02b0a0f3c9eb0d9
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
